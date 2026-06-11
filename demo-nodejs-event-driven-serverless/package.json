@@ -18,7 +18,7 @@
     "start": "npm run profile:local \"sls offline start\""
   },
   "dependencies": {
-    "joi": "13.3.0",
+    "joi": "18.2.1",
     "uuid": "3.3.2"
   },
   "devDependencies": {
